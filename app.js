@@ -3,7 +3,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get("/", (req, res) => {
-  res.send("Hello from my app! 🚀");
+  res.send("Hello from my app v2! 🚀");
 });
 
 // Health check: load balancers and monitoring tools call this
